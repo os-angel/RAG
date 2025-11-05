@@ -1,0 +1,11 @@
+product_id,product_name,category,price,stock,description,rating
+1,Laptop Pro 15,Electronics,1299.99,45,High-performance laptop with 16GB RAM and 512GB SSD. Perfect for developers and creative professionals.,4.7
+2,Wireless Mouse,Accessories,29.99,156,Ergonomic wireless mouse with 6 programmable buttons and long battery life.,4.5
+3,USB-C Hub,Accessories,49.99,89,7-in-1 USB-C hub with HDMI 4K support and fast charging capabilities.,4.6
+4,Mechanical Keyboard,Accessories,119.99,67,RGB mechanical keyboard with Cherry MX switches and customizable macros.,4.8
+5,Monitor 27 4K,Electronics,449.99,23,27-inch 4K monitor with HDR support and 144Hz refresh rate.,4.9
+6,Webcam HD Pro,Electronics,79.99,134,1080p HD webcam with auto-focus and built-in noise-canceling microphone.,4.4
+7,Laptop Stand,Accessories,34.99,201,Adjustable aluminum laptop stand with ergonomic design.,4.5
+8,External SSD 1TB,Storage,139.99,78,Portable SSD with 1TB capacity and USB 3.2 Gen 2 speeds up to 1050MB/s.,4.8
+9,Headphones Wireless,Audio,199.99,56,Active noise-canceling wireless headphones with 30-hour battery life.,4.7
+10,Desk Lamp LED,Office,44.99,112,Smart LED desk lamp with adjustable color temperature and brightness.,4.6
